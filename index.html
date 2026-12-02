@@ -117,6 +117,7 @@ const CONFIG = {
         {
           title: "Photo books of home",
           desc: "Olympic National rainforest, Bremerton, Silverdale, Seattle, and similar.",
+          img: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Hoh_Rain_Forest_Olympic_June_2018_001.jpg/330px-Hoh_Rain_Forest_Olympic_June_2018_001.jpg", square: true,
           emoji: "🏔️"
         },
         {
@@ -144,6 +145,7 @@ const CONFIG = {
           title: "Seasons of the Witch: Imbolc",
           desc: "112-page guidebook.",
           url: "https://www.amazon.com/dp/1922579785",
+          img: "https://m.media-amazon.com/images/I/71e5IRxImgL._SY445_SX342_ML2_.jpg",
           emoji: "📖", tag: "Amazon"
         },
         {
@@ -159,20 +161,55 @@ const CONFIG = {
       id: "games", name: "🎮 Apps & games",
       items: [
         { title: "Finch subscription", desc: "Self-care pet app, Finch Plus. My friend code: M7VTJF41ZQ", img: "https://finchcare.com/icons/circular-pet-bird-face.svg", square: true, emoji: "🐦" },
+        { title: "Simply Piano subscription", desc: "Learn-piano app; gift option explained on their help page.", url: "https://piano-help.hellosimply.com/en/articles/5657087-can-i-buy-simply-as-a-gift-for-someone-special", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Steinway_%26_Sons_concert_grand_piano%2C_model_D-274%2C_manufactured_at_Steinway%27s_factory_in_Hamburg%2C_Germany.png/330px-Steinway_%26_Sons_concert_grand_piano%2C_model_D-274%2C_manufactured_at_Steinway%27s_factory_in_Hamburg%2C_Germany.png", square: true, emoji: "🎹", tag: "hellosimply.com" },
         { title: "Minecraft Game Purchase", url: "https://www.minecraft.net/en-us/article/how-gift-minecraft", img: "https://www.minecraft.net/content/dam/minecraftnet/franchise/logos/Homepage_Download-Launcher_Creeper-Logo_500x500.png", square: true, emoji: "⛏️", tag: "Minecraft.net" }
       ]
     },
     {
       id: "snow", name: "❄️ Snow gear",
       items: [
-        { title: "Snow pants", desc: "Large/Size 32-34 waist. Plain black or blue (or patterned if you're feeling spicey 🔥)", emoji: "🎿" },
-        { title: "Other snow gear", desc: "Snow gloves, hat", emoji: "🧤" },
+        { title: "Snow pants", desc: "Large/Size 32-34 waist. Plain black or blue (or patterned if you're feeling spicey 🔥)", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Ski_suit.jpg/330px-Ski_suit.jpg", square: true, emoji: "🎿" },
+        { title: "Other snow gear", desc: "Snow gloves, hat", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Hestra_Index-Finger_Ski_Gloves.jpg/330px-Hestra_Index-Finger_Ski_Gloves.jpg", square: true, emoji: "🧤" },
         {
           title: "Waffle thermals & cozy long sleeves",
           desc: "Earthy colors, like the rust and sage Sonoma ones I already wear. Subtle or loud patterns both welcome. Linked one is an example.",
           url: "https://www.kohls.com/product/prd-6926909/mens-sonoma-goods-for-life-the-essential-waffle-thermal-top.jsp?topSkuId=66409230&skuId=66409239",
+          img: "https://media.kohlsimg.com/is/image/kohls/6926909_Grey_Heather?wid=200&hei=200", square: true,
           emoji: "🧶", tag: "Kohl's"
         }
+      ]
+    },
+    {
+      id: "everyday", name: "🎒 Everyday & tech",
+      items: [
+        {
+          title: "Classy fun socks",
+          desc: "Fun patterns, still classy. Linked Gold Toe crew socks are an example; similar is great.",
+          url: "https://www.amazon.com/dp/B0D4W21QX1",
+          img: "https://m.media-amazon.com/images/I/91QuyiqCR5L._SY445_SX342_ML2_.jpg", square: true,
+          emoji: "🧦", tag: "Amazon"
+        },
+        {
+          title: "Reusable to-go coffee cup sleeves",
+          desc: "Silicone, heat resistant. Linked 6-pack is an example; similar is great.",
+          url: "https://www.amazon.com/dp/B0BTV49C85",
+          img: "https://m.media-amazon.com/images/I/614zi4Q9DJL._SY445_SX342_ML2_.jpg", square: true,
+          emoji: "☕", tag: "Amazon"
+        },
+        {
+          title: "MagSafe portable charger",
+          desc: "5000mAh slim magnetic power bank.",
+          url: "https://www.amazon.com/dp/B0HMKPPM6V",
+          img: "https://m.media-amazon.com/images/I/61ufhswY9EL._SY445_SX342_ML2_.jpg", square: true,
+          emoji: "🔋", tag: "Amazon"
+        }
+      ]
+    },
+    {
+      id: "bedroom", name: "🛏️ Bedroom",
+      items: [
+        { title: "Twin size mattress", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Pillowtop-mattress.jpg/330px-Pillowtop-mattress.jpg", square: true, emoji: "🛏️" },
+        { title: "Twin size sheets", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Bed_in_Seattle_hotel.jpg/330px-Bed_in_Seattle_hotel.jpg", square: true, emoji: "🛌" }
       ]
     },
     {
@@ -183,6 +220,7 @@ const CONFIG = {
           title: "A Good Keychain",
           desc: "From Etsy.",
           url: "https://www.etsy.com/listing/4436863646/wicked-key-chain-i-have-been-changed-for",
+          img: "https://i.etsystatic.com/24003118/r/il/4fbda2/7623060183/il_340x270.7623060183_ikdd.jpg", square: true,
           emoji: "🔑", tag: "Etsy"
         },
         {
@@ -194,12 +232,14 @@ const CONFIG = {
         {
           title: "Chime Candles",
           url: "https://www.amazon.com/dp/B0DFD1NT9L",
+          img: "https://m.media-amazon.com/images/I/71VJ-bmirmL._SY445_SX342_ML2_.jpg", square: true,
           emoji: "🕯️", tag: "Amazon"
         },
         { title: "Incense", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Combustible_Jasmine_Fragrance_Incense_Sticks.jpg/330px-Combustible_Jasmine_Fragrance_Incense_Sticks.jpg", square: true, emoji: "🪔" },
         {
           title: "Hecate prayer beads",
           url: "https://www.etsy.com/listing/991149504/hecate-hekate-prayer-bead-necklace-in",
+          img: "https://i.etsystatic.com/10534889/r/il/955564/7188574449/il_340x270.7188574449_5f6r.jpg", square: true,
           emoji: "📿", tag: "Etsy"
         },
         { title: "Decorative tray", desc: "Style and size still open.", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Yog%27och_lagan_1.png/330px-Yog%27och_lagan_1.png", square: true, emoji: "🍽️" }
